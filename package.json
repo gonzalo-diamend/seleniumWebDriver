@@ -4,10 +4,10 @@
   "description": "",
   "main": "index.js",
   "dependencies": {
-    "adm-zip": "^0.4.16",
+    "adm-zip": "^0.6.0",
     "https-proxy-agent": "^5.0.0",
     "minimist": "^1.2.5",
-    "protractor": "^4.0.8",
+    "protractor": "^7.0.0",
     "selenium-webdriver": "^4.0.0-alpha.7"
   },
   "devDependencies": {
